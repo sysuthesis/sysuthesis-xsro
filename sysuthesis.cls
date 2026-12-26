@@ -17,9 +17,9 @@
 
 % 配置英文字体
 \RequirePackage{fontspec}
-\setmainfont{Times New Roman}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
 % 解决宋体无法加粗问题（https://zhuanlan.zhihu.com/p/505601359）
-\setCJKmainfont{SimSun}[AutoFakeBold]
+\IfFontExistsTF{SimSun}{\setCJKmainfont{SimSun}[AutoFakeBold]}{\setCJKmainfont{FandolSong-Regular.otf}[AutoFakeBold]}
 
 \RequirePackage[margin=1in, headsep=0.2in, headheight=0.532cm, footskip=0.79cm]{geometry}
 \RequirePackage{fancyhdr}

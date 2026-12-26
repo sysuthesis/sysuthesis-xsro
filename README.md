@@ -10,6 +10,16 @@ This fork switch bibtex to biblatex, still working
 
 本仓库保留上游版本，属于非官方模板。提交前请核对所在学院和年级的格式要求。
 
+## 统一 Docker 编译
+
+在仓库根目录使用 Docker 和 POSIX shell（macOS、Linux 或 WSL）。首次运行会自动拉取[公共镜像](https://github.com/sysuthesis/texlive)。也可按镜像仓库的说明本地构建。
+
+```sh
+./build-docker
+```
+
+源码只读挂载，容器断网编译，成功后将 PDF 写入 `build/`。输出 `main.pdf`。缺少 Times New Roman 或 SimSun 时使用 TeX Gyre Termes 或 Fandol。
+
 一直以来，中山大学的研究生学位论文缺乏官方的统一模板，各个学院的论文格式要求不统一。从2021年上半年开始，中山大学要求所有研究生学位论文必须提交盲审，并且有关部门在学生毕业后仍要对学位论文进行抽查，因此需要一个统一的模板来规范论文的格式，以在盲审以及后续的抽查中取得更多优势。本人使用本模板完成硕士学位论文，并在此之后对模板的细节进行进一步打磨。
 
 ## 如何使用
