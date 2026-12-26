@@ -4,6 +4,12 @@ This fork switch bibtex to biblatex, still working
 
 # 中山大学研究生学位论文 $\LaTeX$ 模板（试用）
 
+[SYSUThesis 模板合集](https://github.com/sysuthesis?tab=repositories) · [原仓库 xsro/SYSUThesis](https://github.com/xsro/SYSUThesis)
+
+**示例入口**　[main.tex](main.tex)。请使用 Biber 处理参考文献。编译前请检查 `Times New Roman` 是否可用。
+
+本仓库保留上游版本，属于非官方模板。提交前请核对所在学院和年级的格式要求。
+
 一直以来，中山大学的研究生学位论文缺乏官方的统一模板，各个学院的论文格式要求不统一。从2021年上半年开始，中山大学要求所有研究生学位论文必须提交盲审，并且有关部门在学生毕业后仍要对学位论文进行抽查，因此需要一个统一的模板来规范论文的格式，以在盲审以及后续的抽查中取得更多优势。本人使用本模板完成硕士学位论文，并在此之后对模板的细节进行进一步打磨。
 
 ## 如何使用
